@@ -26,5 +26,8 @@ Bu uygulama, urunleri listeleyen bir katalog ekrani ve sepet yonetimi sunan Flut
 ![Sepete Eklendı](assets/screenshots/Sepete_eklendi.png)
 ## Sepet
 ![Sepetım](assets/screenshots/Sepetim.png)
+## Bos Sepet
+![Bos Sepet](assets/screenshots/Bos_Sepet.png)
+
 
 
